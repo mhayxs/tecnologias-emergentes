@@ -1,0 +1,17 @@
+
+:root{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.body{
+    font-family: var(Cambria)
+}
+.resumo{
+    text-align: center;
+}
+
+.rodape{
+    text-align: center;
+    background-color: rgba(8, 53, 136, 0.671);
+    color: white;
+}
